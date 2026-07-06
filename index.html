@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Daily Mod-4 Grid Puzzle</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div id="tutorialOverlay" class="tutorial-overlay">
+      <div class="tutorial-card">
+        <h2>How to Play</h2>
+        <p>This is a daily mod-4 puzzle. Your goal is to make every cell equal to 0.</p>
+        <ul>
+          <li>Click any cell to apply a move.</li>
+          <li>The chosen cell and its up/down/left/right neighbors each increase by 1, using mod 4.</li>
+          <li>Keep clicking until the whole grid becomes all zeros.</li>
+        </ul>
+        <button id="startButton">Start Game</button>
+      </div>
+    </div>
+
+    <div id="gameShell" class="app-shell hidden">
+      <header class="header">
+        <div>
+          <p class="eyebrow">Daily Puzzle</p>
+          <h1>Mod-4 Grid Puzzle</h1>
+        </div>
+        <div id="statusPill" class="status-pill">Loading…</div>
+      </header>
+
+      <main class="content">
+        <section class="card">
+          <p id="message" class="message">Today’s puzzle is ready.</p>
+          <div id="grid" class="grid" aria-label="Puzzle grid"></div>
+        </section>
+      </main>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
